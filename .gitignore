@@ -2,3 +2,5 @@ db/*.sqlite3
 tmp/*
 log/*.log
 Gemfile.lock
+config.bat
+node_modules
